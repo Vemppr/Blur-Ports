@@ -1,4 +1,17 @@
-## Blur+ v6.3.1
+# Blur+ v6.3.3
+Credit to [@Vemppr](https://github.com/Vemppr) for the following change:
+- Updated to 26.4.1
+> [!NOTE]
+> Changes include very slight help from Claude AI, do not expect perfection.
+
+> [!CAUTION]
+> NeoForge has not been tested, but builds perfectly.
+
+# Blur+ v6.3.2
+Thanks a bunch to [@amiralimollaei](https://github.com/amiralimollaei) for submitting the following change in [#172](https://github.com/Motschen/Blur/pull/172):
+- Updated to 26.4
+
+# Blur+ v6.3.1
 Thanks a bunch to [@amiralimollaei](https://github.com/amiralimollaei) for submitting the following change in [#164](https://github.com/Motschen/Blur/pull/164):
 - Fix crash in nested screens (such as the new friends menu) 
 
