@@ -4,8 +4,11 @@ Credit to [@Vemppr](https://github.com/Vemppr) for the following change:
 > [!NOTE]
 > Changes include very slight help from Claude AI, do not expect perfection.
 
+> [!WARNING]
+> Original files were forked from [#172](https://github.com/Motschen/Blur/pull/172) before any merge, then modified.
+
 > [!CAUTION]
-> NeoForge has not been tested, but builds perfectly.
+> NeoForge has not been tested, but everything builds perfectly.
 
 # Blur+ v6.3.2
 Thanks a bunch to [@amiralimollaei](https://github.com/amiralimollaei) for submitting the following change in [#172](https://github.com/Motschen/Blur/pull/172):
