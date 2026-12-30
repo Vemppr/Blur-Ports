@@ -119,6 +119,7 @@ public class BlurConfig extends MidnightConfig {
                 public String category() {return "";}
                 public String name() {return "";}
                 public String url() {return "";}
+                @SuppressWarnings("deprecation")
                 public String requiredMod() {return "";}
             };
             RadiusSliderWidget slider = new RadiusSliderWidget(screen.width - 185, 0, 150, 20);
