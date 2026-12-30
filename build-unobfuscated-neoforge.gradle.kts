@@ -2,7 +2,7 @@ import groovy.json.JsonOutput
 import groovy.json.JsonSlurper
 
 plugins {
-    id("net.neoforged.moddev") version "2.0.147" // For unobfuscated releases (>= 26.1)
+    id("net.neoforged.moddev") version "2.0.152" // For unobfuscated releases (>= 26.1)
     id("me.modmuss50.mod-publish-plugin")
     `maven-publish`
 }
