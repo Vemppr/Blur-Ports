@@ -214,14 +214,14 @@ loom {
         create("testClient"
         ) {
             client()
-            configName = "Test Minecraft Client"
-            source(sourceSets.test.get())
+            displayName.set("Test Minecraft Client")
+            sourceSet.set(sourceSets.test.get().name)
         }
         create("testServer"
         ) {
             server()
-            configName = "Test Minecraft Server"
-            source(sourceSets.test.get())
+            displayName.set("Test Minecraft Server")
+            sourceSet.set(sourceSets.test.get().name)
         }
     }
 }
